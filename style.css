@@ -1,0 +1,17 @@
+:root { --wall:#F6F2EA; --card:#FFFFFF; --ink:#0F1C38; --muted:#4A5068; --red:#D40000; --gold:#9A6E12; --line:#E2DCD0; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--wall); color: var(--ink); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Inter", "Helvetica Neue", Arial, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+.logo { font: italic 800 34px/1 "Barlow Condensed", "Helvetica Neue", Arial, sans-serif; text-transform: uppercase; letter-spacing: .5px; text-decoration: none; color: var(--ink); }
+.logo span { color: var(--red); }
+nav { display: flex; gap: 20px; margin: 12px 0 28px; font-weight: 600; }
+nav a, a { color: var(--ink); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 24px; box-shadow: 0 4px 12px rgba(15,28,56,.08); }
+h1 { font-size: 30px; line-height: 1.2; margin: 0 0 8px; }
+h2 { font-size: 20px; margin: 28px 0 6px; }
+.muted { color: var(--muted); }
+label { display: block; font-weight: 600; margin: 16px 0 6px; }
+input, textarea, select { width: 100%; font: inherit; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: #fff; color: var(--ink); }
+textarea { min-height: 140px; }
+button { margin-top: 18px; font: 600 17px/1 inherit; color: #fff; background: var(--red); border: 0; border-radius: 12px; padding: 14px 22px; cursor: pointer; }
+footer { margin-top: 32px; font-size: 14px; color: var(--muted); }

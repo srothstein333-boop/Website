@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hit The Road – Support</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <a class="logo" href="index.html">Hit the <span>road</span></a>
+  <nav><a href="index.html">Support</a><a href="privacy.html">Privacy policy</a></nav>
+
+  <div class="card">
+    <h1>Learn the stories behind great cars</h1>
+    <p class="muted">Hit The Road is an iPhone app with short, story-led lessons about famous cars, real photos, quick quizzes and medals to collect.</p>
+
+    <h2>Need help or have an idea?</h2>
+    <p>Send a question, a bug report or a car you'd like a lesson about. You can also do this inside the app: tap <strong>Send a request</strong>.</p>
+
+    <form action="https://formspree.io/f/mqpbavrb" method="POST">
+      <label for="kind">What is it about?</label>
+      <select id="kind" name="kind">
+        <option>Help with the app</option>
+        <option>Something isn't working</option>
+        <option>A car or topic I'd like</option>
+        <option>Something else</option>
+      </select>
+      <label for="message">Your message</label>
+      <textarea id="message" name="message" required></textarea>
+      <label for="email">Your email (so I can answer)</label>
+      <input id="email" name="email" type="email" autocomplete="email">
+      <input type="hidden" name="source" value="Support website">
+      <button type="submit">Send</button>
+    </form>
+
+    <h2>Common questions</h2>
+    <p><strong>Where is my progress saved?</strong> Only on your iPhone. Deleting the app deletes your progress too.</p>
+    <p><strong>Do I need an account?</strong> No. There are no accounts, ads or in-app purchases.</p>
+    <p><strong>Where do the photos come from?</strong> They are free-license photos (mostly from Wikimedia Commons and Flickr). Each photo's author and license is shown under the photo in the app.</p>
+  </div>
+
+  <footer>Hit The Road is an independent learning app. It is not affiliated with, endorsed or sponsored by any car maker. Car names and badges belong to their owners.</footer>
+</main>
+</body>
+</html>
